@@ -12,3 +12,6 @@ A guide site for university students going through co-op training: journey map, 
 ## Notes
 - Student data (checklists, countdowns, tracker, courses) is stored in the visitor's browser only (localStorage).
 - Student experiences are embedded in `index.html` (`<script id="expData">`). Phone numbers were removed before publishing.
+
+## Run locally
+No build step or server needed: download the repository and open `index.html` in a browser. Keep `CV_Template.docx` in the same folder so the CV download link works.
